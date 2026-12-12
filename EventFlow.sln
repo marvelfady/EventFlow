@@ -1,0 +1,18 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{BC8A1FFA-BEE3-4634-8014-F334798102B3}") = "EventFlow", "EventFlow.vcxproj", "{A59F95BC-B22D-4EA3-A280-28D32A529B27}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A59F95BC-B22D-4EA3-A280-28D32A529B27}.Debug|x64.ActiveCfg = Debug|x64
+		{A59F95BC-B22D-4EA3-A280-28D32A529B27}.Debug|x64.Build.0 = Debug|x64
+		{A59F95BC-B22D-4EA3-A280-28D32A529B27}.Release|x64.ActiveCfg = Release|x64
+		{A59F95BC-B22D-4EA3-A280-28D32A529B27}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,24 @@
+# Database and backups
+*.sqlite*
+*.db
+*.db-*
+*-backup-*/
+web_old/
+
+# Compiled files
+bin/
+build/
+x64/
+.vs/
+*.exe
+*.obj
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+
+# Private files
+*.zip
+.env
+.env.*
